@@ -18,6 +18,6 @@ Converted the provided Figma design into a **fully responsive React website** us
 ## Clone and Run
 ```bash
 git clone https://github.com/Johora99/job-task-1.git
-cd project-folder
+cd technical-task-1
 npm install
 npm run dev
