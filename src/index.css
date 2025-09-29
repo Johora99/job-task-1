@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+@theme {
+  --color-Charcoal: rgba(42, 47, 50, 1);
+  --color-indigo: rgba(27, 23, 67, 1);
+  --color-tealGray: rgba(170, 182, 181, 1);
+  --color-royalBlue: rgba(0, 88, 255, 1);
+}
+
+
+.inter{
+  font-family: "Inter", sans-serif;
+}
+
+
+@layer components {
+  .footerIcon{
+    @apply text-black transition-transform duration-300 group-hover:scale-110 group-hover:rotate-12 flex-shrink-0;
+  }
+  .footerHeading{
+    @apply font-semibold text-sm text-Charcoal;
+  }
+  .footerLink{
+    @apply text-sm text-gray-700 hover:text-black transition-all duration-200 inline-block cursor-pointer;
+  }
+  .iconText{
+    @apply text-sm font-semibold text-Charcoal  cursor-pointer hover:text-black transition-colors duration-200
+  }
+  .bannerButton{
+    @apply bg-white text-royalBlue px-6 py-3 rounded-lg font-bold inline-flex items-center gap-2 hover:bg-gray-50 transition-colors text-sm sm:text-base cursor-pointer;
+  }
+}
